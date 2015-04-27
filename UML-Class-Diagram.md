@@ -1,0 +1,1 @@
+![]([URL=http://radikal.ru/fp/bbbd278d697e48abbad53f83e793cb44][IMG]http://s017.radikal.ru/i421/1504/ca/46d54af127d4t.jpg[/IMG][/URL])
