@@ -1,1 +1,1 @@
-![](http://s017.radikal.ru/i421/1504/ca/46d54af127d4.jpg)![]([URL=http://radikal.ru/fp/bbbd278d697e48abbad53f83e793cb44][IMG]http://s017.radikal.ru/i421/1504/ca/46d54af127d4t.jpg[/IMG][/URL])
+![](http://f-picture.net/lfp/s020.radikal.ru/i709/1505/69/2ca60f5dec8e.jpg/htm)
