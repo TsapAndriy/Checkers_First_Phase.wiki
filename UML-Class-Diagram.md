@@ -1,1 +1,1 @@
-![](http://f-picture.net/lfp/s020.radikal.ru/i709/1505/69/2ca60f5dec8e.jpg/htm)
+![](http://s020.radikal.ru/i709/1505/69/2ca60f5dec8e.jpg)
