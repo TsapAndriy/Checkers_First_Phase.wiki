@@ -1,4 +1,4 @@
-[Project Implications](https://drive.google.com/open?id=0B1OppTFhVE1GbWZGSnRPdUgxeXM&authuser=0)
+https://drive.google.com/file/d/0B1OppTFhVE1GbWZGSnRPdUgxeXM/view?usp=sharing
 
 
 
